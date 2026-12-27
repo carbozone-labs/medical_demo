@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { LabProvider, useLab } from './context/LabContext';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
@@ -132,10 +132,10 @@ function AppShell() {
 export default function App() {
   return (
     <LabProvider>
-      <BrowserRouter>
+      <HashRouter>
         <ScrollToTop />
         <AppShell />
-      </BrowserRouter>
+      </HashRouter>
     </LabProvider>
   );
 }
