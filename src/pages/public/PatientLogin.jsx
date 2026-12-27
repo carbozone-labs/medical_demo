@@ -49,7 +49,7 @@ export default function PatientLogin() {
         <span>Back to Home</span>
       </Link>
 
-      <div className="p-5 sm:p-7 rounded-3xl bg-slate-50 border border-slate-200 shadow-sm space-y-6">
+      <div className="p-5 sm:p-7 rounded-3xl glass-panel space-y-6">
         <div className="text-center">
           <div className="w-12 h-12 rounded-2xl bg-medical-700 text-white flex items-center justify-center mx-auto shadow-sm mb-3">
             <User className="w-6 h-6" />
@@ -64,7 +64,7 @@ export default function PatientLogin() {
         <button
           type="button"
           onClick={handleDemoPatientLogin}
-          className="w-full min-h-[52px] px-4 py-3 rounded-2xl bg-medical-700 hover:bg-medical-800 active:scale-[0.99] text-white font-bold text-base shadow-sm flex items-center justify-center gap-2 transition"
+          className="w-full min-h-[52px] px-4 py-3 rounded-2xl glass-btn-primary font-bold text-base flex items-center justify-center gap-2"
         >
           <CheckCircle2 className="w-5 h-5 shrink-0" />
           <span>Demo Patient Login (1-Tap)</span>

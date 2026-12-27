@@ -22,7 +22,7 @@ export default function Contact() {
       {/* Info Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         {/* Opening Hours */}
-        <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+        <div className="p-5 rounded-2xl glass-card">
           <div className="flex items-center justify-between gap-2 mb-3">
             <div className="flex items-center gap-2 font-display font-bold text-slate-900">
               <Clock className="w-5 h-5 text-medical-600" />
@@ -43,7 +43,7 @@ export default function Contact() {
         </div>
 
         {/* Address */}
-        <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between">
+        <div className="p-5 rounded-2xl glass-card flex flex-col justify-between">
           <div>
             <div className="flex items-center gap-2 font-display font-bold text-slate-900 mb-2">
               <MapPin className="w-5 h-5 text-medical-600" />
@@ -59,7 +59,7 @@ export default function Contact() {
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
         <a
           href={labInfo.phoneHref}
-          className="flex items-center justify-center gap-2 min-h-[50px] px-4 py-3 rounded-2xl bg-medical-700 hover:bg-medical-800 active:scale-[0.98] text-white font-semibold text-sm sm:text-base shadow-sm transition"
+          className="flex items-center justify-center gap-2 min-h-[50px] px-4 py-3 rounded-2xl glass-btn-primary font-semibold text-sm sm:text-base"
         >
           <PhoneCall className="w-4 h-4 shrink-0" />
           <span>Call Now</span>
@@ -69,7 +69,7 @@ export default function Contact() {
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center justify-center gap-2 min-h-[50px] px-4 py-3 rounded-2xl bg-whatsapp-600 hover:bg-whatsapp-700 active:scale-[0.98] text-white font-semibold text-sm sm:text-base shadow-sm transition"
+          className="flex items-center justify-center gap-2 min-h-[50px] px-4 py-3 rounded-2xl glass-btn-whatsapp font-semibold text-sm sm:text-base"
         >
           <MessageCircle className="w-4 h-4 shrink-0" />
           <span>WhatsApp</span>
@@ -79,7 +79,7 @@ export default function Contact() {
           href={labInfo.mapsDirectionsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center justify-center gap-2 min-h-[50px] px-4 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200/80 active:scale-[0.98] text-slate-800 font-semibold text-sm sm:text-base transition"
+          className="flex items-center justify-center gap-2 min-h-[50px] px-4 py-3 rounded-2xl glass-panel hover:bg-white/90 text-slate-800 font-semibold text-sm sm:text-base transition"
         >
           <Navigation className="w-4 h-4 shrink-0 text-medical-700" />
           <span>Get Directions</span>
@@ -87,7 +87,7 @@ export default function Contact() {
       </div>
 
       {/* Embedded Google Map */}
-      <div className="rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 shadow-sm">
+      <div className="rounded-2xl overflow-hidden glass-panel p-1.5">
         <iframe
           title="Demo Pathology Lab Location Map"
           src={labInfo.mapsEmbedUrl}

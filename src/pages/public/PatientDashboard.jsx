@@ -51,7 +51,7 @@ export default function PatientDashboard() {
   return (
     <div className="max-w-4xl mx-auto px-4 py-6 sm:py-10 space-y-6">
       {/* Header */}
-      <div className="p-5 rounded-3xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div className="p-5 rounded-3xl glass-panel flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <span className="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-medical-50 text-medical-800 border border-medical-200 mb-1.5">
             Patient Portal (Demo)
@@ -116,7 +116,7 @@ export default function PatientDashboard() {
             return (
               <div
                 key={b.id}
-                className="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-4"
+                className="p-4 sm:p-5 rounded-2xl glass-card space-y-4"
               >
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div>

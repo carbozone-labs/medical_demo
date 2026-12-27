@@ -107,7 +107,7 @@ export default function ReceptionDashboard() {
     >
       {/* Quick Stats */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-        <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+        <div className="p-4 rounded-2xl glass-card">
           <div className="flex items-center justify-between text-slate-500 text-xs font-semibold">
             <span>Today&apos;s Bookings</span>
             <CalendarCheck className="w-4 h-4 text-sky-600" />
@@ -117,7 +117,7 @@ export default function ReceptionDashboard() {
           </div>
         </div>
 
-        <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+        <div className="p-4 rounded-2xl glass-card">
           <div className="flex items-center justify-between text-slate-500 text-xs font-semibold">
             <span>Pending Home Pickup</span>
             <Home className="w-4 h-4 text-amber-600" />
@@ -127,7 +127,7 @@ export default function ReceptionDashboard() {
           </div>
         </div>
 
-        <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+        <div className="p-4 rounded-2xl glass-card">
           <div className="flex items-center justify-between text-slate-500 text-xs font-semibold">
             <span>In Collection / Lab</span>
             <FlaskConical className="w-4 h-4 text-purple-600" />
@@ -137,7 +137,7 @@ export default function ReceptionDashboard() {
           </div>
         </div>
 
-        <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+        <div className="p-4 rounded-2xl glass-card">
           <div className="flex items-center justify-between text-slate-500 text-xs font-semibold">
             <span>Reports Ready</span>
             <CheckCircle2 className="w-4 h-4 text-emerald-600" />
@@ -196,7 +196,7 @@ export default function ReceptionDashboard() {
           filteredBookings.map((b) => (
             <div
               key={b.id}
-              className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4"
+              className="p-4 rounded-2xl glass-card flex flex-col md:flex-row md:items-center justify-between gap-4"
             >
               <div className="space-y-1 min-w-0">
                 <div className="flex flex-wrap items-center gap-2">

@@ -52,9 +52,9 @@ export default function PortalLayout({ title, subtitle, children }) {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 flex flex-col">
+    <div className="min-h-screen flex flex-col">
       {/* Portal Top Header */}
-      <header className="sticky top-0 z-40 bg-white border-b border-slate-200 shadow-sm">
+      <header className="sticky top-0 z-40 glass-nav">
         <div className="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
           {/* Left: Brand + Demo Badge */}
           <div className="flex items-center gap-2.5 min-w-0">

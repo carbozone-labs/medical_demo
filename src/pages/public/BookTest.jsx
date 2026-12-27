@@ -87,7 +87,7 @@ export default function BookTest() {
 
   return (
     <div className="max-w-2xl mx-auto px-4 py-6 sm:py-10">
-      <div className="p-5 sm:p-7 rounded-3xl bg-slate-50 border border-slate-200 shadow-sm">
+      <div className="p-5 sm:p-7 rounded-3xl glass-panel">
         <div className="flex items-center gap-2.5 mb-2">
           <div className="w-9 h-9 rounded-xl bg-medical-100 text-medical-700 flex items-center justify-center shrink-0">
             <ClipboardList className="w-5 h-5" />
@@ -265,7 +265,7 @@ export default function BookTest() {
           {/* Submit Button */}
           <button
             type="submit"
-            className="w-full min-h-[54px] mt-2 px-5 py-3.5 rounded-2xl bg-whatsapp-600 hover:bg-whatsapp-700 active:scale-[0.99] text-white font-bold text-base shadow-sm flex items-center justify-center gap-2 transition"
+            className="w-full min-h-[54px] mt-2 px-5 py-3.5 rounded-2xl glass-btn-whatsapp font-bold text-base flex items-center justify-center gap-2"
           >
             <MessageCircle className="w-5 h-5 shrink-0" />
             <span>Send Booking on WhatsApp</span>

@@ -30,7 +30,7 @@ export default function Navbar() {
     }`;
 
   return (
-    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <header className="sticky top-0 z-40 glass-nav">
       <div className="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
         {/* Brand */}
         <Link
@@ -65,14 +65,14 @@ export default function Navbar() {
         <div className="flex items-center gap-2 shrink-0">
           <Link
             to="/login"
-            className="hidden sm:inline-flex items-center px-3 py-2 rounded-xl text-xs font-semibold text-medical-700 bg-medical-50 hover:bg-medical-100 transition"
+            className="hidden sm:inline-flex items-center px-3 py-2 rounded-xl text-xs font-semibold text-medical-800 bg-white/70 border border-white/80 hover:bg-white transition shadow-sm"
           >
             Patient Login
           </Link>
 
           <a
             href={labInfo.phoneHref}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-medical-700 hover:bg-medical-800 active:scale-[0.98] text-white text-xs sm:text-sm font-semibold shadow-sm transition"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl glass-btn-primary text-xs sm:text-sm font-semibold"
           >
             <PhoneCall className="w-4 h-4 shrink-0" />
             <span>Call</span>
@@ -92,7 +92,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       {menuOpen && (
-        <div className="md:hidden border-t border-slate-200 bg-white px-4 py-3 shadow-lg">
+        <div className="md:hidden border-t border-white/60 bg-white/85 backdrop-blur-2xl px-4 py-3 shadow-lg">
           <nav className="flex flex-col gap-1" aria-label="Mobile navigation">
             {NAV_LINKS.map((item) => (
               <NavLink

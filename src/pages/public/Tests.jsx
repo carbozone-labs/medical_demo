@@ -33,7 +33,7 @@ export default function Tests() {
         </p>
 
         {/* Sample List Banner */}
-        <div className="mt-4 flex items-start gap-2.5 p-3.5 rounded-2xl bg-amber-50 border border-amber-200 text-amber-900 text-xs sm:text-sm">
+        <div className="mt-4 flex items-start gap-2.5 p-3.5 rounded-2xl bg-amber-50/80 backdrop-blur-md border border-amber-200/80 text-amber-900 text-xs sm:text-sm">
           <Info className="w-4 h-4 text-amber-700 shrink-0 mt-0.5" />
           <p className="font-medium">
             Sample List — Test names &amp; prices are demo placeholders.
@@ -51,7 +51,7 @@ export default function Tests() {
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search tests (e.g., CBC, Thyroid, Sugar, Lipid)..."
             aria-label="Search tests and packages"
-            className="w-full min-h-[48px] pl-11 pr-10 py-3 rounded-2xl bg-slate-50 border border-slate-200 text-slate-900 placeholder:text-slate-400 focus:outline-none focus:bg-white focus:ring-2 focus:ring-medical-600 focus:border-medical-600 transition text-sm sm:text-base"
+            className="w-full min-h-[48px] pl-11 pr-10 py-3 rounded-2xl bg-white/70 backdrop-blur-xl border border-white/80 text-slate-900 placeholder:text-slate-500 focus:outline-none focus:bg-white/90 focus:ring-2 focus:ring-medical-600 transition text-sm sm:text-base shadow-sm"
           />
           {searchQuery && (
             <button
@@ -75,8 +75,8 @@ export default function Tests() {
                 onClick={() => setSelectedCategory(category)}
                 className={`min-h-[40px] px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition ${
                   active
-                    ? 'bg-medical-700 text-white shadow-sm'
-                    : 'bg-slate-100 text-slate-700 hover:bg-slate-200/80'
+                    ? 'glass-btn-primary'
+                    : 'bg-white/65 backdrop-blur-md border border-white/75 text-slate-700 hover:bg-white/90'
                 }`}
               >
                 {category}

@@ -61,7 +61,7 @@ export default function StaffLogin() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 flex flex-col justify-center px-4 py-8">
+    <div className="min-h-screen flex flex-col justify-center px-4 py-8">
       <div className="max-w-md w-full mx-auto space-y-6">
         {/* Back link */}
         <div>
@@ -124,7 +124,7 @@ export default function StaffLogin() {
         </div>
 
         {/* Standard Email/Password Form (for realism) */}
-        <div className="p-5 rounded-3xl bg-white border border-slate-200 shadow-sm">
+        <div className="p-5 rounded-3xl glass-panel">
           <h2 className="font-display font-bold text-sm text-slate-800 mb-3">
             Standard Staff Sign In (Demo)
           </h2>

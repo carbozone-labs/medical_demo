@@ -5,12 +5,12 @@ export default function FaqAccordion({ question, answer, defaultOpen = false }) 
   const [isOpen, setIsOpen] = useState(defaultOpen);
 
   return (
-    <div className="rounded-2xl bg-slate-50 border border-slate-200/80 overflow-hidden">
+    <div className="rounded-2xl glass-panel overflow-hidden transition-all duration-300">
       <button
         type="button"
         onClick={() => setIsOpen((prev) => !prev)}
         aria-expanded={isOpen}
-        className="w-full min-h-[52px] px-4 py-3.5 text-left flex items-center justify-between gap-3 font-semibold text-slate-900 text-sm sm:text-base hover:bg-slate-100/70 transition"
+        className="w-full min-h-[52px] px-4 py-3.5 text-left flex items-center justify-between gap-3 font-semibold text-slate-900 text-sm sm:text-base hover:bg-white/40 transition"
       >
         <span>{question}</span>
         <ChevronDown

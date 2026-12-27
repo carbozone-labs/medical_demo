@@ -26,6 +26,22 @@ function ScrollToTop() {
   return null;
 }
 
+function AmbientBackground() {
+  return (
+    <div
+      aria-hidden="true"
+      className="fixed inset-0 -z-10 overflow-hidden bg-gradient-to-br from-white via-sky-50/70 to-medical-50/80 pointer-events-none"
+    >
+      {/* Top-left soft medical teal blob */}
+      <div className="ambient-blob-1 absolute -top-24 -left-20 w-80 h-80 sm:w-[28rem] sm:h-[28rem] rounded-full bg-medical-200/55 blur-3xl" />
+      {/* Top-right icy cyan / sky blue blob */}
+      <div className="ambient-blob-2 absolute top-16 -right-24 w-72 h-72 sm:w-[26rem] sm:h-[26rem] rounded-full bg-sky-200/55 blur-3xl" />
+      {/* Bottom-center soft cyan glow */}
+      <div className="ambient-blob-3 absolute -bottom-24 left-1/4 w-80 h-80 sm:w-[30rem] sm:h-[30rem] rounded-full bg-cyan-100/65 blur-3xl" />
+    </div>
+  );
+}
+
 function PatientProtectedRoute({ children }) {
   const { patientUser } = useLab();
   if (!patientUser) {
@@ -52,9 +68,10 @@ function AppShell() {
     pathname.startsWith('/admin');
 
   return (
-    <div className="min-h-screen flex flex-col bg-white">
+    <div className="relative min-h-screen flex flex-col">
+      <AmbientBackground />
       {!isPortalRoute && <Navbar />}
-      <main className="flex-1">
+      <main key={pathname} className="flex-1 page-enter">
         <Routes>
           {/* Public Routes */}
           <Route path="/" element={<Home />} />

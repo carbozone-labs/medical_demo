@@ -28,53 +28,55 @@ export default function Home() {
     <div className="max-w-5xl mx-auto px-4">
       {/* Hero Section */}
       <section className="pt-6 pb-8 sm:pt-10 sm:pb-12">
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-medical-50 border border-medical-200/70 text-medical-800 text-xs font-semibold mb-4">
-          <MapPin className="w-3.5 h-3.5 text-medical-600" />
-          <span>{labInfo.location}</span>
-        </div>
-
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-slate-900 tracking-tight leading-tight">
-          {labInfo.name}
-        </h1>
-
-        <p className="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
-          {labInfo.tagline}
-        </p>
-
-        {/* Prominent Side-by-Side CTAs */}
-        <div className="mt-6 grid grid-cols-2 sm:flex sm:flex-wrap gap-3">
-          <a
-            href={labInfo.phoneHref}
-            className="flex items-center justify-center gap-2 min-h-[52px] sm:min-w-[180px] px-5 py-3.5 rounded-2xl bg-medical-700 hover:bg-medical-800 active:scale-[0.98] text-white font-semibold text-base shadow-sm transition"
-          >
-            <PhoneCall className="w-5 h-5 shrink-0" />
-            <span>Call Now</span>
-          </a>
-
-          <a
-            href={quickWhatsAppUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center justify-center gap-2 min-h-[52px] sm:min-w-[180px] px-5 py-3.5 rounded-2xl bg-whatsapp-600 hover:bg-whatsapp-700 active:scale-[0.98] text-white font-semibold text-base shadow-sm transition"
-          >
-            <MessageCircle className="w-5 h-5 shrink-0" />
-            <span>WhatsApp</span>
-          </a>
-        </div>
-
-        {/* Trust Highlights */}
-        <div className="mt-6 flex flex-wrap items-center gap-2.5">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs sm:text-sm font-medium">
-            <FileCheck2 className="w-4 h-4 text-medical-600" />
-            <span>Same-day reports</span>
+        <div className="p-5 sm:p-8 rounded-3xl glass-panel">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/80 border border-medical-200/80 text-medical-800 text-xs font-semibold mb-4 shadow-sm">
+            <MapPin className="w-3.5 h-3.5 text-medical-600" />
+            <span>{labInfo.location}</span>
           </div>
-          <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs sm:text-sm font-medium">
-            <HomeIcon className="w-4 h-4 text-medical-600" />
-            <span>Home collection available</span>
+
+          <h1 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-slate-900 tracking-tight leading-tight">
+            {labInfo.name}
+          </h1>
+
+          <p className="mt-3 text-base sm:text-lg text-slate-700 leading-relaxed max-w-2xl">
+            {labInfo.tagline}
+          </p>
+
+          {/* Prominent Side-by-Side CTAs */}
+          <div className="mt-6 grid grid-cols-2 sm:flex sm:flex-wrap gap-3">
+            <a
+              href={labInfo.phoneHref}
+              className="flex items-center justify-center gap-2 min-h-[52px] sm:min-w-[180px] px-5 py-3.5 rounded-2xl glass-btn-primary font-semibold text-base"
+            >
+              <PhoneCall className="w-5 h-5 shrink-0" />
+              <span>Call Now</span>
+            </a>
+
+            <a
+              href={quickWhatsAppUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 min-h-[52px] sm:min-w-[180px] px-5 py-3.5 rounded-2xl glass-btn-whatsapp font-semibold text-base"
+            >
+              <MessageCircle className="w-5 h-5 shrink-0" />
+              <span>WhatsApp</span>
+            </a>
           </div>
-          <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs sm:text-sm font-medium">
-            <ShieldCheck className="w-4 h-4 text-medical-600" />
-            <span>Hygienic testing</span>
+
+          {/* Trust Highlights */}
+          <div className="mt-6 flex flex-wrap items-center gap-2.5">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/75 border border-white/80 text-slate-800 text-xs sm:text-sm font-medium shadow-sm">
+              <FileCheck2 className="w-4 h-4 text-medical-600" />
+              <span>Same-day reports</span>
+            </div>
+            <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/75 border border-white/80 text-slate-800 text-xs sm:text-sm font-medium shadow-sm">
+              <HomeIcon className="w-4 h-4 text-medical-600" />
+              <span>Home collection available</span>
+            </div>
+            <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/75 border border-white/80 text-slate-800 text-xs sm:text-sm font-medium shadow-sm">
+              <ShieldCheck className="w-4 h-4 text-medical-600" />
+              <span>Hygienic testing</span>
+            </div>
           </div>
         </div>
       </section>
@@ -111,7 +113,7 @@ export default function Home() {
         <div className="mt-5">
           <Link
             to="/tests"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200/80 text-slate-800 font-semibold text-sm transition"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-3 rounded-xl glass-panel hover:bg-white/85 text-slate-800 font-semibold text-sm transition"
           >
             <span>View All Tests</span>
             <ArrowRight className="w-4 h-4" />

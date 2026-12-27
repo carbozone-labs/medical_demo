@@ -75,7 +75,7 @@ export default function DoctorDashboard() {
               {pendingQueue.map((b) => (
                 <div
                   key={b.id}
-                  className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+                  className="p-4 rounded-2xl glass-card flex flex-col sm:flex-row sm:items-center justify-between gap-3"
                 >
                   <div>
                     <div className="flex items-center gap-2 flex-wrap">
@@ -121,7 +121,7 @@ export default function DoctorDashboard() {
             {approvedArchive.map((b) => (
               <div
                 key={b.id}
-                className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-center justify-between gap-3"
+                className="p-4 rounded-2xl glass-card flex items-center justify-between gap-3"
               >
                 <div className="min-w-0">
                   <div className="flex items-center gap-1.5">

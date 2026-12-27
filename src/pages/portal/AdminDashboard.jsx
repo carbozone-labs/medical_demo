@@ -137,7 +137,7 @@ export default function AdminDashboard() {
     >
       {/* KPI Cards */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-        <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+        <div className="p-4 rounded-2xl glass-card">
           <div className="flex items-center justify-between text-xs font-semibold text-slate-500">
             <span>Total Patients</span>
             <Users className="w-4 h-4 text-sky-600" />
@@ -147,7 +147,7 @@ export default function AdminDashboard() {
           </div>
         </div>
 
-        <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+        <div className="p-4 rounded-2xl glass-card">
           <div className="flex items-center justify-between text-xs font-semibold text-slate-500">
             <span>Revenue (Approx. Demo)</span>
             <IndianRupee className="w-4 h-4 text-emerald-600" />
@@ -157,7 +157,7 @@ export default function AdminDashboard() {
           </div>
         </div>
 
-        <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+        <div className="p-4 rounded-2xl glass-card">
           <div className="flex items-center justify-between text-xs font-semibold text-slate-500">
             <span>Home Collections</span>
             <Home className="w-4 h-4 text-medical-600" />
@@ -167,7 +167,7 @@ export default function AdminDashboard() {
           </div>
         </div>
 
-        <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+        <div className="p-4 rounded-2xl glass-card">
           <div className="flex items-center justify-between text-xs font-semibold text-slate-500">
             <span>Pending Reports</span>
             <Clock className="w-4 h-4 text-amber-600" />
@@ -213,7 +213,7 @@ export default function AdminDashboard() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
           {/* Add/Edit Form */}
           <div className="lg:col-span-5">
-            <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+            <div className="p-5 rounded-2xl glass-panel">
               <h2 className="font-display font-bold text-base text-slate-900 mb-3">
                 {editingTestId ? 'Edit Test / Package' : 'Add New Test / Package'}
               </h2>
@@ -328,7 +328,7 @@ export default function AdminDashboard() {
             {tests.map((test) => (
               <div
                 key={test.id}
-                className="p-3.5 rounded-2xl bg-white border border-slate-200 flex items-center justify-between gap-3"
+                className="p-3.5 rounded-2xl glass-card flex items-center justify-between gap-3"
               >
                 <div className="min-w-0">
                   <div className="font-display font-bold text-slate-900 text-sm truncate">

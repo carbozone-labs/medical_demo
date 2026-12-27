@@ -6,10 +6,8 @@ export default function TestCard({ test, compact = false }) {
 
   return (
     <div
-      className={`flex flex-col justify-between gap-4 p-4 sm:p-5 rounded-2xl border transition ${
-        test.popular
-          ? 'bg-medical-50/70 border-medical-200 hover:border-medical-300'
-          : 'bg-slate-50 border-slate-200/80 hover:border-medical-200'
+      className={`flex flex-col justify-between gap-4 p-4 sm:p-5 rounded-2xl glass-card ${
+        test.popular ? 'ring-1 ring-medical-300/60 bg-medical-50/45' : ''
       }`}
     >
       <div>
@@ -50,10 +48,10 @@ export default function TestCard({ test, compact = false }) {
 
         <Link
           to={`/book?test=${encodeURIComponent(test.name)}`}
-          className={`shrink-0 min-h-[44px] px-4 py-2 rounded-xl font-semibold text-sm inline-flex items-center gap-1.5 active:scale-[0.97] transition ${
+          className={`shrink-0 min-h-[44px] px-4 py-2 rounded-xl font-semibold text-sm inline-flex items-center gap-1.5 transition ${
             test.popular
-              ? 'bg-medical-700 text-white hover:bg-medical-800 shadow-sm'
-              : 'bg-white border border-medical-600 text-medical-700 hover:bg-medical-700 hover:text-white'
+              ? 'glass-btn-primary'
+              : 'bg-white/80 border border-medical-600/70 text-medical-800 hover:bg-medical-700 hover:text-white shadow-sm'
           }`}
         >
           <span>Book</span>

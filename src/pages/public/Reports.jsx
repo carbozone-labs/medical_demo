@@ -33,7 +33,7 @@ export default function Reports() {
             href={reportStatusUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[52px] px-6 py-3.5 rounded-2xl bg-whatsapp-600 hover:bg-whatsapp-700 active:scale-[0.98] text-white font-semibold text-base shadow-sm transition"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[52px] px-6 py-3.5 rounded-2xl glass-btn-whatsapp font-semibold text-base"
           >
             <MessageCircle className="w-5 h-5 shrink-0" />
             <span>Ask Report Status on WhatsApp</span>
